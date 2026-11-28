@@ -8,20 +8,20 @@ namespace Subsets_of_An_Array
         //Step 1: Add 1
         //Keep:  []
         //Add 1: [1]
-        //Subsets now: []  [1]
+        //Subsets now: [], [1]
 
 
         //Step 2: Add 2
-        //Keep:  []   [1]
-        //Add 2: [2][1, 2]
-        //Subsets now: []  [1][2][1, 2]
+        //Keep:  []     [1]
+        //Add 2: [2]  [1, 2]
+        //Subsets now: [], [1], [2], [1, 2]
 
 
 
         //Step 3: Add 3
-        //Keep:  []   [1][2][1, 2]
-        //Add 3: [3][1, 3][2, 3][1, 2, 3]
-        //Subsets now: []  [1][2][1, 2][3][1, 3][2, 3][1, 2, 3]
+        //Keep:  []   [1]    [2]     [1, 2]
+        //Add 3: [3] [1, 3] [2, 3]  [1, 2, 3]
+        //Subsets now: [], [1], [2], [1, 2], [3], [1, 3], [2, 3], [1, 2, 3]
 
         public static List<List<int>> GetSubsetsIterative(int[] nums)
         {
