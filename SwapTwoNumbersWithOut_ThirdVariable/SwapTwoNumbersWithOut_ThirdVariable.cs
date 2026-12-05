@@ -30,6 +30,19 @@ namespace SwapTwoNumbersWithOut_ThirdVariable
             b2 = a2 ^ b2;
             a2 = a2 ^ b2;
 
+            //            1.How Bitwise XOR(^) Makes Swapping Possible
+            //              The ^ operator compares two integers bit by bit. For each bit position, it outputs 1 if the bits are different, and 0 if they are the same:
+
+            //             0 ^ 0 = 0
+            //             1 ^ 1 = 0
+            //             0 ^ 1 = 1
+            //             1 ^ 0 = 1
+
+//            Bit Value -->  128,64,32,16,8,4,2,1 --> Total
+//                   10 -->    0, 0, 0, 0,1,0,1,0 --> 8 + 2 = 10
+//                   25 -->    0, 0, 0, 1,1,0,0,1 --> 16 + 8 + 1 = 25
+
+
             Console.WriteLine($"Before Swap: a2 = {a2}, b2 = {b2}");// a2 = 25, b2 = 10
 
             //2. Bitwise XOR Approach (^ — Overflow-Safe) --> Time: O(1) | Space: O(1)
